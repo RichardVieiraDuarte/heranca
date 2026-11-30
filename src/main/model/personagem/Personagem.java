@@ -5,6 +5,10 @@ public class Personagem {
     protected String nome;
     protected int vida = 100;
 
+    public void atacar() {
+        System.out.println(nome + " ataca.");
+    }
+
     public Personagem(String nome) {
         this.nome = nome;
     }
@@ -28,4 +32,5 @@ public class Personagem {
     public void setVida(int vida) {
         this.vida = vida;
     }
+
 }
